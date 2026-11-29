@@ -20,7 +20,7 @@ const rx = (a) => (a * Math.PI) / 180;
 
 // ---------- Painted 2-Step Toon Materials ----------
 const grad = (() => {
-  const d = new Uint8Array([102, 102, 102, 255, 255, 255, 255, 255]);
+  const d = new Uint8Array([158, 152, 146, 255, 255, 255, 255, 255]);
   const t = new THREE.DataTexture(d, 2, 1);
   t.minFilter = t.magFilter = THREE.NearestFilter;
   t.needsUpdate = true;
@@ -180,33 +180,33 @@ let tableWaterGlass, snackBiscuitsGroup, tableWalletMesh;
     add(box(1.44, 0.10, 0.18), M.beam, wx, 1.22, -2.77, houseG);
   }
 
-  // Porch overhang beam & clean terracotta hipped roof (starts cleanly above y = 3.55)
-  add(tbox(12.2, 0.22, 5.2, 2), M.white, 0, 3.66, -0.65, houseG);
+  // Porch overhang beam & clean terracotta hipped roof (shortened front overhang so warm sun lights veranda!)
+  add(tbox(12.2, 0.22, 3.2, 2), M.white, 0, 3.66, -1.85, houseG);
   for (const s of [-1, 1]) {
-    const rf = add(tbox(12.8, 0.22, 3.8, 2), M.roof, 0, 4.65, -1.55 + s * 1.65, houseG);
+    const rf = add(tbox(12.8, 0.22, 3.6, 2), M.roof, 0, 4.65, -2.15 + s * 1.55, houseG);
     rf.rotation.x = s * 0.52;
   }
-  add(box(12.9, 0.16, 0.26), M.white, 0, 5.48, -1.55, houseG);
+  add(box(12.9, 0.16, 0.26), M.white, 0, 5.45, -2.15, houseG);
 
-  // ---- CENTERPIECE 1: Clean Teak Veranda Lounge Chair (x = -0.58, z = -0.36) ----
-  // Open right side / low armrests so Younger Brother can stand right beside/behind & massage shoulders cleanly!
+  // ---- CENTERPIECE 1: Clean Teak Veranda Lounge Chair (x = -0.58, z = -0.60, front edge z = -0.32) ----
+  // Placed cleanly behind Seated Brother (z = -0.26) so his shorts & knees never clip the 3D cushion!
   const chairG = new THREE.Group();
-  chairG.position.set(-0.58, 0, -0.36);
+  chairG.position.set(-0.58, 0, -0.60);
   houseG.add(chairG);
-  add(tbox(1.06, 0.10, 0.86, 1.5), M.teak, 0, 0.44, 0, chairG);
-  add(box(0.94, 0.08, 0.76), M.coralCushion, 0, 0.52, 0.02, chairG);
-  for (const [lx, lz] of [[-0.44, -0.34], [0.44, -0.34], [-0.44, 0.34], [0.44, 0.34]]) {
-    add(tbox(0.10, 0.44, 0.10, 1), M.beam, lx, 0.22, lz, chairG);
+  add(tbox(1.04, 0.10, 0.56, 1.5), M.teak, 0, 0.43, 0, chairG);
+  add(box(0.92, 0.08, 0.48), M.coralCushion, 0, 0.50, 0.02, chairG);
+  for (const [lx, lz] of [[-0.44, -0.22], [0.44, -0.22], [-0.44, 0.22], [0.44, 0.22]]) {
+    add(tbox(0.10, 0.43, 0.10, 1), M.beam, lx, 0.215, lz, chairG);
   }
-  // Low backrest (y = 0.50..0.94) so Seated Brother's shoulders & head remain 100% visible!
-  add(tbox(1.04, 0.44, 0.09, 1.5), M.beam, 0, 0.72, -0.39, chairG);
+  // Low backrest (y = 0.50..0.96) framing Seated Brother from behind
+  add(tbox(1.02, 0.46, 0.09, 1.5), M.beam, 0, 0.73, -0.25, chairG);
 
-  // ---- CENTERPIECE 2: Low Teak Side/Coffee Table (x = +1.05, z = -0.25) with Water, Snacks & Wallet ----
+  // ---- CENTERPIECE 2: Low Teak Side/Coffee Table (x = +1.05, z = -0.56, front edge z = -0.28) ----
   const tableG = new THREE.Group();
-  tableG.position.set(1.05, 0, -0.25);
+  tableG.position.set(1.05, 0, -0.56);
   houseG.add(tableG);
-  add(tbox(1.08, 0.08, 0.68, 1.5), M.teak, 0, 0.48, 0, tableG);
-  for (const [lx, lz] of [[-0.44, -0.24], [0.44, -0.24], [-0.44, 0.24], [0.44, 0.24]]) {
+  add(tbox(1.08, 0.08, 0.56, 1.5), M.teak, 0, 0.48, 0, tableG);
+  for (const [lx, lz] of [[-0.44, -0.20], [0.44, -0.20], [-0.44, 0.20], [0.44, 0.20]]) {
     add(tbox(0.08, 0.48, 0.08, 1), M.beam, lx, 0.24, lz, tableG);
   }
 

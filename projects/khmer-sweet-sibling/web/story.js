@@ -111,10 +111,10 @@ const KICKS = [
 
 // ---------- Continuous 3D Camera Choreography (26 Shots, 100% Unobstructed z >= 3.6, y <= 3.1) ----------
 const CAMS = {
-  // 1. Frame-0 Hook: Energetic push on both brothers nose-to-nose bickering on the sunlit veranda!
+  // 1. Frame-0 Hook: Energetic push on both brothers nose-to-nose bickering out on the open sunlit veranda!
   s01_hook_daily_bicker: [
-    { f: 0,  pos: [-0.20, 1.82, 6.2], look: [0.0, 1.08, -0.15], fov: 41 },
-    { f: 62, pos: [0.18,  1.72, 5.4], look: [0.0, 1.08, -0.15], fov: 39, ease: 'easeOut' },
+    { f: 0,  pos: [-0.20, 1.82, 6.5], look: [0.0, 1.08, 0.45], fov: 41 },
+    { f: 62, pos: [0.18,  1.72, 5.7], look: [0.0, 1.08, 0.45], fov: 39, ease: 'easeOut' },
   ],
   // 2. Glide into veranda two-shot: Younger Bro politely hands cold water to surprised Seated Older Bro!
   s02_hook_offer_water: [
@@ -148,8 +148,8 @@ const CAMS = {
   ],
   // 8. Veranda snack heist: Younger Bro sneaks golden biscuits right off the coffee table while Older Bro gasps!
   s08_steal_snacks: [
-    { f: 359, pos: [0.65, 1.82, 6.2], look: [0.48, 0.98, -0.22], fov: 42 },
-    { f: 406, pos: [0.88, 1.72, 5.4], look: [0.58, 0.98, -0.22], fov: 40, ease: 'easeOut' },
+    { f: 359, pos: [0.18, 1.88, 7.0], look: [0.18, 1.00, -0.22], fov: 44 },
+    { f: 406, pos: [0.32, 1.78, 6.3], look: [0.22, 1.00, -0.22], fov: 42, ease: 'easeOut' },
   ],
   // 9. Golden sunlight shift: crane push onto Seated Older Bro bewildered by a giant '?' Mystery Badge!
   s09_strange_today: [
@@ -218,8 +218,8 @@ const CAMS = {
   ],
   // 22. Lateral tracking shot as Younger Bro turns his nose up & struts away completely unbothered!
   s22_walk_away_aloof: [
-    { f: 1181, pos: [0.45, 1.82, 6.2], look: [0.40, 1.00, -0.15], fov: 42 },
-    { f: 1227, pos: [1.35, 1.78, 5.9], look: [1.10, 1.00, -0.05], fov: 41 },
+    { f: 1181, pos: [0.10, 1.88, 7.0], look: [0.10, 1.02, -0.18], fov: 44 },
+    { f: 1227, pos: [0.55, 1.82, 6.6], look: [0.45, 1.02, -0.12], fov: 43 },
   ],
   // 23. Reluctant Payoff: Older Bro sighs & holds out 5,000៛ — Younger Bro zooms back grinning to grab it!
   s23_reluctant_pay_up: [
@@ -233,13 +233,13 @@ const CAMS = {
   ],
   // 25. Warm Sunset Viewer Question: Older Bro shrugs with empty wallet beside cheeky Younger Bro!
   s25_viewer_question: [
-    { f: 1408, pos: [-0.25, 1.82, 6.1], look: [0.0, 1.04, 0.10], fov: 41 },
-    { f: 1457, pos: [0.25,  1.76, 5.6], look: [0.0, 1.04, 0.10], fov: 40 },
+    { f: 1408, pos: [-0.25, 1.82, 6.4], look: [0.0, 1.04, 0.45], fov: 41 },
+    { f: 1457, pos: [0.25,  1.76, 5.9], look: [0.0, 1.04, 0.45], fov: 40 },
   ],
   // 26. Cheerful Sunset Crane Pullback + Rollo Thumbs-Up Like & Comment CTA Badges!
   s26_like_comment_finale: [
-    { f: 1458, pos: [0.0, 1.92, 7.2], look: [0.0, 1.16, 0.05],  fov: 43 },
-    { f: 1519, pos: [0.0, 2.88, 9.6], look: [0.0, 1.48, -1.10], fov: 44, ease: 'smooth' },
+    { f: 1458, pos: [0.0, 1.92, 7.5], look: [0.0, 1.16, 0.45],  fov: 43 },
+    { f: 1519, pos: [0.0, 2.88, 9.8], look: [0.0, 1.48, -0.80], fov: 44, ease: 'smooth' },
   ],
 };
 
@@ -309,7 +309,7 @@ export const actorsAt = (f, T) => {
     return {
       x: opts.x ?? -0.58,
       y: opts.y ?? 0,
-      z: opts.z ?? -0.30,
+      z: opts.z ?? -0.24,
       s: opts.s ?? 1.0,
       key,
       draw: (p) => T.siblingChar(p, 'olderBro', o),
@@ -349,8 +349,8 @@ export const actorsAt = (f, T) => {
   switch (S.id) {
     case 's01_hook_daily_bicker':
       return [
-        siblingStand('olderBro', -0.44, -0.15, { expr: 'bicker', facing: 1, pose: 'bicker', tilt: 4 + idO.tilt }),
-        siblingStand('youngerBro', 0.44, -0.12, { expr: 'bicker', facing: -1, pose: 'bicker', tilt: -4 + idY.tilt }),
+        siblingStand('olderBro', -0.44, 0.48, { expr: 'bicker', facing: 1, pose: 'bicker', tilt: 4 + idO.tilt }),
+        siblingStand('youngerBro', 0.44, 0.50, { expr: 'bicker', facing: -1, pose: 'bicker', tilt: -4 + idY.tilt }),
       ];
 
     case 's02_hook_offer_water': {
@@ -359,14 +359,14 @@ export const actorsAt = (f, T) => {
       const st = f < 98 ? walk(f, 63, 1.0, 0.7).phase : 0;
       return [
         olderSeated({ expr: 'shock', look: 0.4, sitPose: 'relax' }),
-        siblingStand('youngerBro', yx, -0.22, { expr: 'sweetAngel', facing: -1, pose: 'offerWater', step: st }),
+        siblingStand('youngerBro', yx, -0.18, { expr: 'sweetAngel', facing: -1, pose: 'offerWater', step: st }),
       ];
     }
 
     case 's03_hook_shoulder_rub':
       return [
         olderSeated({ expr: 'shock', look: 0.5, sitPose: 'relax' }),
-        siblingStand('youngerBro', -0.06, -0.26, { expr: 'sweetAngel', facing: -1, pose: 'massage', tilt: -5 + idY.tilt }),
+        siblingStand('youngerBro', -0.06, -0.20, { expr: 'sweetAngel', facing: -1, pose: 'massage', tilt: -5 + idY.tilt }),
       ];
 
     case 's04_hook_clutch_wallet':
@@ -392,8 +392,8 @@ export const actorsAt = (f, T) => {
 
     case 's08_steal_snacks':
       return [
-        olderSeated({ x: -0.58, z: -0.32, expr: 'shock', facing: 1, look: 0.6, sitPose: 'relax' }),
-        siblingStand('youngerBro', 1.12, -0.08, { expr: 'sneakMunch', facing: -1, pose: 'eatSnack' }),
+        olderSeated({ x: -0.58, z: -0.24, expr: 'shock', facing: 1, look: 0.6, sitPose: 'relax' }),
+        siblingStand('youngerBro', 0.90, -0.16, { expr: 'sneakMunch', facing: -1, pose: 'eatSnack' }),
       ];
 
     case 's09_strange_today':
@@ -477,7 +477,7 @@ export const actorsAt = (f, T) => {
 
     case 's22_walk_away_aloof': {
       const u = ramp(f, 1181, 1227);
-      const yx = lerp(0.32, 1.68, u);
+      const yx = lerp(0.24, 1.28, u);
       const st = walk(f, 1181, 1.15, 0.72).phase;
       return [
         olderSeated({ expr: 'fondSigh', facing: 1, look: 0.6, sitPose: 'relax' }),
@@ -503,14 +503,14 @@ export const actorsAt = (f, T) => {
 
     case 's25_viewer_question':
       return [
-        siblingStand('olderBro', -0.44, 0.12, { expr: 'fondSigh', facing: 0, pose: 'shrugWallet' }),
-        siblingStand('youngerBro', 0.44, 0.12, { expr: 'grin', facing: -1, pose: 'happyLoot' }),
+        siblingStand('olderBro', -0.44, 0.48, { expr: 'fondSigh', facing: 0, pose: 'shrugWallet' }),
+        siblingStand('youngerBro', 0.44, 0.48, { expr: 'grin', facing: -1, pose: 'happyLoot' }),
       ];
 
     case 's26_like_comment_finale':
       return [
-        siblingStand('olderBro', -0.48, 0.12, { expr: 'relief_open', facing: 0, pose: 'waveCTA' }),
-        siblingStand('youngerBro', 0.48, 0.12, { expr: 'sweetAngel', facing: 0, pose: 'waveCTA' }),
+        siblingStand('olderBro', -0.48, 0.48, { expr: 'relief_open', facing: 0, pose: 'waveCTA' }),
+        siblingStand('youngerBro', 0.48, 0.48, { expr: 'sweetAngel', facing: 0, pose: 'waveCTA' }),
       ];
 
     default:
@@ -543,7 +543,7 @@ export const fxAt = (f, T) => {
 
   switch (S.id) {
     case 's01_hook_daily_bicker':
-      return [badge('clashBolt', 0.0, 1.62, -0.05, 0.56)];
+      return [badge('clashBolt', 0.0, 1.62, 0.56, 0.56)];
 
     case 's04_hook_clutch_wallet':
       return [badge('walletShield', -0.58, 1.72, -0.24, 0.54, { pop: M.back(ramp(f, 138, 152)) })];
@@ -592,8 +592,8 @@ export const fxAt = (f, T) => {
 
     case 's26_like_comment_finale':
       return [
-        badge('likeBadge', -0.54, 1.96, 0.18, 0.58, { pop: M.back(ramp(f, 1462, 1478)) }),
-        badge('commentBadge', 0.54, 1.96, 0.18, 0.58, { pop: M.back(ramp(f, 1478, 1494)) }),
+        badge('likeBadge', -0.54, 1.96, 0.54, 0.58, { pop: M.back(ramp(f, 1462, 1478)) }),
+        badge('commentBadge', 0.54, 1.96, 0.54, 0.58, { pop: M.back(ramp(f, 1478, 1494)) }),
       ];
 
     default:

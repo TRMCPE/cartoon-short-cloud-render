@@ -401,12 +401,12 @@ export const siblingChar = (p, roleKey, opts = {}) => {
     p.dot(tcx + 32 * u, tcy - 22 * u - sq, 5.8 * u, skin);
   } else if (pose === "whisper") {
     const shF = dir > 0 ? shR : shL, shB = dir > 0 ? shL : shR;
-    // Back hand resting gently toward brother's shoulder
-    p.stroke(curve(shB, [tcx + dir * 22 * u, tcy + 4 * u], [tcx + dir * 56 * u, 556]), 5.2 * u, armCol);
-    p.dot(tcx + dir * 56 * u, 556, 5.4 * u, skin);
-    // Front hand cupped right beside mouth whispering!
-    const mx = cx + dir * 26 * u, my = hc + 20 * u;
-    p.stroke(curve(shF, [shF[0] + dir * 20 * u, chin + 24 * u], [mx, my]), 5.5 * u, armCol);
+    // Outer arm resting casually on hip (zero arm crossing!)
+    p.stroke(curve(shB, [shB[0] - dir * 16 * u, tcy + 10 * u], [tcx - dir * 24 * u, hipY - 4 * u]), 5.2 * u, armCol);
+    p.dot(tcx - dir * 24 * u, hipY - 4 * u, 5.4 * u, skin);
+    // Front hand cupped cleanly beside mouth whispering toward brother's ear!
+    const mx = cx + dir * 28 * u, my = hc + 20 * u;
+    p.stroke(curve(shF, [shF[0] + dir * 18 * u, chin + 22 * u], [mx, my]), 5.5 * u, armCol);
     p.ell(mx, my, 6.5 * u, 9.5 * u, skin, 2.8 * u, 0, 360, dir * -18);
   } else if (pose === "askMoney") {
     const shF = dir > 0 ? shR : shL, shB = dir > 0 ? shL : shR;
