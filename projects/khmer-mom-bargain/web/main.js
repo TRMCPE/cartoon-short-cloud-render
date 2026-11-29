@@ -437,8 +437,8 @@ const clouds = [];
 // 5. DYNAMIC STORY FX MESHES (COMPUTER LASER SCAN, OSCAR SPOTLIGHT, GOLD AURA)
 // ============================================================================
 // A. Terminator / Computer Veggie Laser Scan Cone (Scene 3: «ភ្នែកគាត់ស្កេនបន្លែដូចកុំព្យូទ័រ!»)
-const laserBeamMat = new THREE.MeshBasicMaterial({ color: '#00f5d4', transparent: true, opacity: 0.30, side: THREE.DoubleSide, depthWrite: false });
-const laserBeamMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.85, 1.65), laserBeamMat);
+const laserBeamMat = new THREE.MeshBasicMaterial({ color: '#00f5d4', transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false });
+const laserBeamMesh = new THREE.Mesh(new THREE.PlaneGeometry(1.35, 1.05), laserBeamMat);
 laserBeamMesh.userData.ndSkip = true; laserBeamMesh.visible = false; laserBeamMesh.renderOrder = 3;
 scene.add(laserBeamMesh);
 

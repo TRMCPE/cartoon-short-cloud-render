@@ -177,29 +177,58 @@ export function clayTileRoof(seed = 11) {
   return c;
 }
 
-/** Cobalt-Blue & White Authentic Khmer Market Banner Sign («ផ្សារបន្លែធម្មជាតិ») */
+/** Crisp Vector Cambodian Riel Currency Glyph (៛) — 100% immune to headless Linux missing fonts! */
+function strokeRielSymbol(g, cx, cy, h, color) {
+  const w = h * 0.52;
+  g.save();
+  g.strokeStyle = color;
+  g.fillStyle = color;
+  g.lineCap = 'round';
+  g.lineJoin = 'round';
+  g.lineWidth = Math.max(3, h * 0.12);
+  // Vertical main stem + top Khmer flame curl
+  g.beginPath();
+  g.moveTo(cx, cy + h * 0.44);
+  g.lineTo(cx, cy - h * 0.30);
+  g.quadraticCurveTo(cx - w * 0.35, cy - h * 0.48, cx + w * 0.35, cy - h * 0.42);
+  g.stroke();
+  // S-curve body wrapping the stem
+  g.beginPath();
+  g.moveTo(cx + w * 0.48, cy - h * 0.16);
+  g.bezierCurveTo(cx - w * 0.62, cy - h * 0.22, cx - w * 0.58, cy + h * 0.06, cx + w * 0.05, cy + h * 0.04);
+  g.bezierCurveTo(cx + w * 0.62, cy + h * 0.04, cx + w * 0.56, cy + h * 0.34, cx - w * 0.46, cy + h * 0.28);
+  g.stroke();
+  g.restore();
+}
+
+/** Cobalt-Blue & Gold Authentic Cambodian Market Header Signboard */
 export function khmerMarketSignTex() {
   const [c, g] = cv(768, 220);
   g.fillStyle = '#1455b8'; g.fillRect(0, 0, 768, 220);
   g.strokeStyle = '#ffffff'; g.lineWidth = 12; g.strokeRect(12, 12, 744, 196);
-  g.strokeStyle = '#ffd644'; g.lineWidth = 4; g.strokeRect(24, 24, 720, 172);
-  // Crisp Khmer header text + vegetable icons so it reads unmistakably Cambodian
+  g.strokeStyle = '#ffd644'; g.lineWidth = 5; g.strokeRect(26, 26, 716, 168);
+  // Ornate Golden Khmer Kbach Medallion + Fresh Veggie Crest in center
   g.fillStyle = '#ffd644';
-  g.font = 'bold 64px "Noto Sans Khmer", "Khmer OS Battambang", sans-serif';
-  g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.fillText('ផ្សារបន្លែខ្មែរ', 384, 108);
-  // Cute painted leafy icons flanking the sign
-  for (const sx of [96, 672]) {
+  for (let i = -2; i <= 2; i++) {
+    const mx = 384 + i * 74, mh = i === 0 ? 48 : Math.abs(i) === 1 ? 36 : 26;
+    g.beginPath();
+    g.moveTo(mx - 26, 148);
+    g.quadraticCurveTo(mx, 148 - mh * 1.6, mx + 26, 148);
+    g.closePath(); g.fill();
+  }
+  g.fillRect(240, 148, 288, 14);
+  // Flanking Painted Veggie Icons (Morning Glory, Chilies & Limes)
+  for (const sx of [112, 656]) {
     g.fillStyle = '#52d65a';
-    g.beginPath(); g.ellipse(sx - 12, 110, 22, 12, -0.5, 0, 7); g.fill();
-    g.beginPath(); g.ellipse(sx + 12, 110, 22, 12, 0.5, 0, 7); g.fill();
-    g.fillStyle = '#ff4d4d';
-    g.beginPath(); g.arc(sx, 122, 10, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(sx - 16, 110, 26, 14, -0.5, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(sx + 16, 110, 26, 14, 0.5, 0, 7); g.fill();
+    g.fillStyle = '#ff3b3b';
+    g.beginPath(); g.arc(sx, 124, 13, 0, 7); g.fill();
   }
   return c;
 }
 
-/** Hand-Painted Cardboard Market Stall Price Sign («១០,០០០៛» / «៥,០០០៛») */
+/** Hand-Painted Cardboard Market Stall Price Sign («10,000៛» / «5,000៛!») */
 export function priceSignTex(slashed = false) {
   const [c, g] = cv(384, 220);
   g.fillStyle = '#e3ba82'; g.fillRect(0, 0, 384, 220);
@@ -207,19 +236,22 @@ export function priceSignTex(slashed = false) {
   g.fillStyle = '#fff9eb'; g.fillRect(18, 18, 348, 184);
   if (!slashed) {
     g.fillStyle = '#c91c24';
-    g.font = 'bold 68px "Noto Sans Khmer", "DejaVu Sans", sans-serif';
+    g.font = 'bold 68px "DejaVu Sans", sans-serif';
     g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('10,000៛', 192, 112);
+    g.fillText('10,000', 170, 114);
+    strokeRielSymbol(g, 326, 112, 62, '#c91c24');
   } else {
     g.fillStyle = '#8c8c8c';
-    g.font = 'bold 42px "Noto Sans Khmer", "DejaVu Sans", sans-serif';
+    g.font = 'bold 42px "DejaVu Sans", sans-serif';
     g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('10,000៛', 192, 66);
+    g.fillText('10,000', 176, 66);
+    strokeRielSymbol(g, 276, 65, 38, '#8c8c8c');
     g.strokeStyle = '#e01e26'; g.lineWidth = 8;
-    g.beginPath(); g.moveTo(86, 82); g.lineTo(298, 50); g.stroke();
+    g.beginPath(); g.moveTo(78, 84); g.lineTo(306, 48); g.stroke();
     g.fillStyle = '#158a3e';
-    g.font = 'bold 66px "Noto Sans Khmer", "DejaVu Sans", sans-serif';
-    g.fillText('5,000៛!', 192, 146);
+    g.font = 'bold 66px "DejaVu Sans", sans-serif';
+    g.fillText('5,000', 168, 148);
+    strokeRielSymbol(g, 298, 146, 58, '#158a3e');
   }
   return c;
 }
