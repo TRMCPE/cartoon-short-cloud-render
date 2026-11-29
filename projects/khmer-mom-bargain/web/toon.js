@@ -1458,41 +1458,41 @@ export const drawMarketFx = (p, kind = "price10kTag", k = 0) => {
 
   if (kind === "price10kTag") {
     // Bold Floating "10,000៛!" Vendor Price Bubble!
-    const bg = rrect(95, 340, 505, 520, 32);
-    p.shadedFill(bg, "#fff8e7", "#f2d694", light, 195, 0.4);
+    const bg = rrect(80, 340, 520, 520, 32);
+    p.shadedFill(bg, "#fff8e7", "#f2d694", light, 205, 0.4);
     p.inkRing(bg, 10, thick);
     g.save();
     g.fillStyle = "#d90429";
-    g.font = 'bold 76px "DejaVu Sans", sans-serif';
+    g.font = 'bold 70px "DejaVu Sans", sans-serif';
     g.textAlign = "center"; g.textBaseline = "middle";
-    g.fillText("10,000", 268, 434);
-    g.fillText("!", 456, 434);
+    g.fillText("10,000", 236, 434);
+    g.fillText("!", 474, 434);
     g.restore();
-    drawVectorRiel(p, 422, 430, 66, "#d90429");
+    drawVectorRiel(p, 426, 430, 62, "#d90429");
   } else if (kind === "priceSlash5k") {
     // Dramatic Half-Price Slash: Crossed-out 10,000៛ -> Glowing Emerald 5,000៛ (-50%)!
-    const bg = rrect(85, 290, 515, 590, 34);
-    p.shadedFill(bg, "#1a2433", "#0e141d", light, 205, 0.4);
+    const bg = rrect(78, 290, 522, 590, 34);
+    p.shadedFill(bg, "#1a2433", "#0e141d", light, 210, 0.4);
     p.inkRing(bg, 10.5, thick);
     g.save();
     g.fillStyle = "#adb5bd";
-    g.font = 'bold 52px "DejaVu Sans", sans-serif';
+    g.font = 'bold 48px "DejaVu Sans", sans-serif';
     g.textAlign = "center"; g.textBaseline = "middle";
-    g.fillText("10,000", 278, 368);
+    g.fillText("10,000", 262, 368);
     g.restore();
-    drawVectorRiel(p, 392, 366, 44, "#adb5bd");
+    drawVectorRiel(p, 404, 366, 42, "#adb5bd");
     // Fiery red diagonal sword slash across 10,000៛!
-    p.band([[140, 398], [460, 338]], "#ff2a55", 14, 3.5, "round");
+    p.band([[135, 398], [465, 338]], "#ff2a55", 14, 3.5, "round");
     g.save();
     g.fillStyle = "#38ef7d";
-    g.font = 'bold 84px "DejaVu Sans", sans-serif';
+    g.font = 'bold 78px "DejaVu Sans", sans-serif';
     g.textAlign = "center"; g.textBaseline = "middle";
-    g.fillText("5,000", 268, 492);
-    g.fillText("!", 448, 492);
+    g.fillText("5,000", 244, 492);
+    g.fillText("!", 466, 492);
     g.restore();
-    drawVectorRiel(p, 408, 488, 70, "#38ef7d");
-    drawSparkleStar(p, 125, 320, 26, GOLD_STAR, 4);
-    drawSparkleStar(p, 478, 548, 28, GOLD_STAR, 4);
+    drawVectorRiel(p, 418, 488, 66, "#38ef7d");
+    drawSparkleStar(p, 120, 320, 26, GOLD_STAR, 4);
+    drawSparkleStar(p, 482, 548, 28, GOLD_STAR, 4);
   } else if (kind === "sellerJackpot") {
     // Flying Banknotes + Gold Coins Erupting Around Overjoyed Seller!
     const bob1 = Math.sin(k * 6) * 16, bob2 = Math.cos(k * 5) * 14;
@@ -1503,26 +1503,26 @@ export const drawMarketFx = (p, kind = "price10kTag", k = 0) => {
     drawSparkleStar(p, 460, 485 + bob1, 32, "#ffffff", 5);
   } else if (kind === "computerHud") {
     // Sci-Fi Terminator / AI Computer Vegetable Scanner Readout («ស្កេនដូចកុំព្យូទ័រ»)!
-    const bg = rrect(85, 300, 515, 560, 22);
+    const bg = rrect(78, 300, 522, 560, 22);
     p.poly(bg, "rgba(8,28,36,0.90)", 8);
     // Cyan corner targeting brackets
-    for (const [bx, sx] of [[108, 1], [492, -1]]) {
+    for (const [bx, sx] of [[102, 1], [498, -1]]) {
       for (const [by, sy] of [[320, 1], [540, -1]]) {
         p.stroke([[bx, by + sy * 28], [bx, by], [bx + sx * 28, by]], 6, "#00f5d4");
       }
     }
     g.save();
     g.fillStyle = "#00f5d4";
-    g.font = 'bold 38px "DejaVu Sans", monospace';
+    g.font = 'bold 36px "DejaVu Sans", monospace';
     g.textAlign = "center";
     g.fillText("AI SCAN: 99%", 300, 380);
     g.fillStyle = "#ffd644";
-    g.font = 'bold 58px "DejaVu Sans", sans-serif';
-    g.fillText("MAX: 5,000", 272, 470);
+    g.font = 'bold 52px "DejaVu Sans", sans-serif';
+    g.fillText("MAX: 5,000", 264, 470);
     g.restore();
-    drawVectorRiel(p, 448, 452, 50, "#ffd644");
+    drawVectorRiel(p, 456, 454, 46, "#ffd644");
     const scanY = 330 + ((k * 120) % 190);
-    p.stroke([[112, scanY], [488, scanY]], 4.5, "#ff2a55");
+    p.stroke([[108, scanY], [492, scanY]], 4.5, "#ff2a55");
   } else if (kind === "oscarTrophy") {
     // Gleaming Golden Oscar Statuette + Spotlight Stars («ក្បាច់សម្តែងកម្រិតអូស្ការ»)!
     const bob = Math.sin(k * 4) * 10;
@@ -1570,18 +1570,18 @@ export const drawMarketFx = (p, kind = "price10kTag", k = 0) => {
     p.dot(364, 450 + bob, 9, "#d8ffbe");
   } else if (kind === "schoolVsMarket") {
     // Crossed-Out School Chalkboard vs Golden Market Crown («កំពូលវិជ្ជាផ្សារដែលសាលាមិនដែលបង្រៀន!»)
-    const board = rrect(125, 340, 475, 535, 18);
-    p.shadedFill(board, "#1e5638", "#123824", light, 175, 0.4);
+    const board = rrect(105, 340, 495, 535, 18);
+    p.shadedFill(board, "#1e5638", "#123824", light, 190, 0.4);
     p.inkRing(board, 9.5, thick);
     g.save();
     g.fillStyle = "#ffffff";
-    g.font = 'bold 48px "DejaVu Sans", sans-serif';
+    g.font = 'bold 36px "DejaVu Sans", sans-serif';
     g.textAlign = "center"; g.textBaseline = "middle";
     g.fillText("10,000 = 10,000", 300, 438);
     g.restore();
     // Giant Red X over textbook math!
-    p.band([[175, 372], [425, 504]], "#ff2a55", 16, 3.5, "round");
-    p.band([[425, 372], [175, 504]], "#ff2a55", 16, 3.5, "round");
+    p.band([[165, 372], [435, 504]], "#ff2a55", 16, 3.5, "round");
+    p.band([[435, 372], [165, 504]], "#ff2a55", 16, 3.5, "round");
   } else if (kind === "likeCommentCta") {
     // Crisp Thumbs-Up LIKE + Comment Speech Bubble Card («កុំភ្លេចចុចឡៃ និងខមិនប្រាប់ផង!»)
     const pulse = 1.0 + 0.06 * Math.sin(k * 7);

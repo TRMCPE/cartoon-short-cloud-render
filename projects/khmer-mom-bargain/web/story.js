@@ -551,7 +551,7 @@ export const fxAt = (f, T) => {
   } else if (f >= 164 && f <= 195) {
     addFx('bonusTrioBurst', -0.46, 0.56, -0.42, 0.74);
   } else if (f >= 252 && f <= 283) {
-    addFx('price10kTag', -0.36, 0.68, -2.05, 0.68);
+    addFx('price10kTag', -0.14, 0.88, -2.05, 0.56);
   } else if (f >= 375 && f <= 444) {
     addFx('sellerJackpot', 0.05, 0.58, -2.10, 0.78);
   } else if (f >= 506 && f <= 566) {
@@ -567,11 +567,11 @@ export const fxAt = (f, T) => {
   } else if (f >= 1060 && f <= 1132) {
     addFx('bonusTrioBurst', 1.18, 0.58, -0.95, 0.74);
   } else if (f >= 1300 && f <= 1402) {
-    addFx('priceSlash5k', -0.02, 0.68, -0.85, 0.70);
+    addFx('priceSlash5k', -0.02, 0.92, -0.85, 0.66);
   } else if (f >= 1408 && f <= 1480) {
-    addFx('schoolVsMarket', -0.38, 0.58, -0.45, 0.74);
+    addFx('schoolVsMarket', -0.38, 0.58, -0.45, 0.72);
   } else if (f >= 1530 && f <= 1599) {
-    addFx('likeCommentCta', -0.02, 0.68, -0.65, 0.74);
+    addFx('likeCommentCta', -0.02, 0.94, -0.65, 0.72);
   }
 
   return fx;
