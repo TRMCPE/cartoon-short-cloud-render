@@ -58,12 +58,16 @@ def chunk_words(words, min_w=2, max_w=4, max_chars=18):
         if cur:
             gap = w["s"] - cur[-1]["e"]
             cur_chars = sum(visual_len(x["w"]) for x in cur) + len(cur) + visual_len(word_text)
+            prev_sent_end = bool(re.search(r"[.!?។][»\"”']*$", cur[-1]["w"]))
             prev_punct = bool(re.search(r"[.!?,;:។៖»]$", cur[-1]["w"]))
-            if len(cur) >= max_w or (cur_chars > max_chars and len(cur) >= min_w) or gap > 0.35 or (prev_punct and len(cur) >= min_w):
-                chunks.append(cur)
+            if prev_sent_end or len(cur) >= max_w or (cur_chars > max_chars and len(cur) >= min_w) or gap > 0.35 or (prev_punct and len(cur) >= min_w):
+                if len(cur) == 1 and prev_sent_end and chunks and len(chunks[-1]) < max_w and not re.search(r"[.!?។][»\"”']*$", chunks[-1][-1]["w"]):
+                    chunks[-1].extend(cur)
+                else:
+                    chunks.append(cur)
                 cur = []
         cur.append({"w": word_text, "s": float(w["s"]), "e": float(w["e"])})
-        if re.search(r"[.!?។]$", word_text) and len(cur) >= min_w:
+        if re.search(r"[.!?។][»\"”']*$", word_text) and len(cur) >= min_w:
             chunks.append(cur)
             cur = []
     if cur:
