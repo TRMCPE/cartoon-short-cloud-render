@@ -1,0 +1,92 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Viral,Noto Sans Khmer,58,&H00FFFFFF,&H0044D6FF,&H001A1014,&H55000000,-1,0,0,0,100,100,0,0,1,6.2,3.5,5,70,70,460,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.04,0:00:00.55,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}មានជំងឺ{\c&H00FFFFFF&\fscx100\fscy100} ចម្លែកមួយ
+Dialogue: 0,0:00:00.55,0:00:01.55,Viral,,0,0,0,,{\an5\pos(540,1460)}មានជំងឺ {\c&H0044D6FF&\fscx106\fscy106}ចម្លែកមួយ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.55,0:00:01.91,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ដែលគ្រូពេទ្យ{\c&H00FFFFFF&\fscx100\fscy100} ព្យាបាលមិនជា...
+Dialogue: 0,0:00:01.91,0:00:02.67,Viral,,0,0,0,,{\an5\pos(540,1460)}ដែលគ្រូពេទ្យ {\c&H0044D6FF&\fscx106\fscy106}ព្យាបាលមិនជា...{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.70,0:00:03.35,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}នោះគឺជំងឺ{\c&H00FFFFFF&\fscx100\fscy100} ឈឺពោះ
+Dialogue: 0,0:00:03.35,0:00:03.99,Viral,,0,0,0,,{\an5\pos(540,1460)}នោះគឺជំងឺ {\c&H0044D6FF&\fscx106\fscy106}ឈឺពោះ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.99,0:00:04.56,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ចំម៉ោងលាងចាន{\c&H00FFFFFF&\fscx100\fscy100} របស់បងប្អូន ខ្មែរ!
+Dialogue: 0,0:00:04.56,0:00:04.86,Viral,,0,0,0,,{\an5\pos(540,1460)}ចំម៉ោងលាងចាន {\c&H0044D6FF&\fscx106\fscy106}របស់បងប្អូន{\c&H00FFFFFF&\fscx100\fscy100} ខ្មែរ!
+Dialogue: 0,0:00:04.86,0:00:05.25,Viral,,0,0,0,,{\an5\pos(540,1460)}ចំម៉ោងលាងចាន របស់បងប្អូន {\c&H0044D6FF&\fscx106\fscy106}ខ្មែរ!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.63,0:00:06.27,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ពេលកំពុង{\c&H00FFFFFF&\fscx100\fscy100} ញ៉ាំបាយល្ងាច
+Dialogue: 0,0:00:06.27,0:00:06.81,Viral,,0,0,0,,{\an5\pos(540,1460)}ពេលកំពុង {\c&H0044D6FF&\fscx106\fscy106}ញ៉ាំបាយល្ងាច{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.86,0:00:07.16,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ទាំងអ្នក{\c&H00FFFFFF&\fscx100\fscy100} ទាំងប្អូនអ្នក សុទ្ធតែ
+Dialogue: 0,0:00:07.16,0:00:07.87,Viral,,0,0,0,,{\an5\pos(540,1460)}ទាំងអ្នក {\c&H0044D6FF&\fscx106\fscy106}ទាំងប្អូនអ្នក{\c&H00FFFFFF&\fscx100\fscy100} សុទ្ធតែ
+Dialogue: 0,0:00:07.87,0:00:08.23,Viral,,0,0,0,,{\an5\pos(540,1460)}ទាំងអ្នក ទាំងប្អូនអ្នក {\c&H0044D6FF&\fscx106\fscy106}សុទ្ធតែ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.23,0:00:08.95,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}សុខភាពល្អ{\c&H00FFFFFF&\fscx100\fscy100} និយាយសើចសប្បាយ
+Dialogue: 0,0:00:08.95,0:00:09.88,Viral,,0,0,0,,{\an5\pos(540,1460)}សុខភាពល្អ {\c&H0044D6FF&\fscx106\fscy106}និយាយសើចសប្បាយ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.88,0:00:10.38,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ញ៉ាំអស់បាយ{\c&H00FFFFFF&\fscx100\fscy100} រាប់ចាន!
+Dialogue: 0,0:00:10.38,0:00:10.80,Viral,,0,0,0,,{\an5\pos(540,1460)}ញ៉ាំអស់បាយ {\c&H0044D6FF&\fscx106\fscy106}រាប់ចាន!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.96,0:00:11.55,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ប៉ុន្តែគ្រាន់តែ{\c&H00FFFFFF&\fscx100\fscy100} ដាក់ស្លាបព្រា
+Dialogue: 0,0:00:11.55,0:00:12.09,Viral,,0,0,0,,{\an5\pos(540,1460)}ប៉ុន្តែគ្រាន់តែ {\c&H0044D6FF&\fscx106\fscy106}ដាក់ស្លាបព្រា{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.09,0:00:12.53,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ចុះភ្លាម{\c&H00FFFFFF&\fscx100\fscy100} ហើយឃើញម៉ែ
+Dialogue: 0,0:00:12.53,0:00:12.97,Viral,,0,0,0,,{\an5\pos(540,1460)}ចុះភ្លាម {\c&H0044D6FF&\fscx106\fscy106}ហើយឃើញម៉ែ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.97,0:00:13.76,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}សម្លឹងទៅ{\c&H00FFFFFF&\fscx100\fscy100} គំនរចាន ប្រឡាក់...
+Dialogue: 0,0:00:13.76,0:00:14.22,Viral,,0,0,0,,{\an5\pos(540,1460)}សម្លឹងទៅ {\c&H0044D6FF&\fscx106\fscy106}គំនរចាន{\c&H00FFFFFF&\fscx100\fscy100} ប្រឡាក់...
+Dialogue: 0,0:00:14.22,0:00:14.77,Viral,,0,0,0,,{\an5\pos(540,1460)}សម្លឹងទៅ គំនរចាន {\c&H0044D6FF&\fscx106\fscy106}ប្រឡាក់...{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.79,0:00:15.45,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}សង្គ្រាមរត់គេច{\c&H00FFFFFF&\fscx100\fscy100} ក៏ចាប់ផ្តើម!
+Dialogue: 0,0:00:15.45,0:00:16.34,Viral,,0,0,0,,{\an5\pos(540,1460)}សង្គ្រាមរត់គេច {\c&H0044D6FF&\fscx106\fscy106}ក៏ចាប់ផ្តើម!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.46,0:00:16.97,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}អ្នក និងប្អូន{\c&H00FFFFFF&\fscx100\fscy100} ស្រាប់តែស្ទុះងើប
+Dialogue: 0,0:00:16.97,0:00:17.53,Viral,,0,0,0,,{\an5\pos(540,1460)}អ្នក និងប្អូន {\c&H0044D6FF&\fscx106\fscy106}ស្រាប់តែស្ទុះងើប{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.53,0:00:18.05,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ព្រមគ្នា{\c&H00FFFFFF&\fscx100\fscy100} ធ្វើមុខដូច ឈឺចាប់ខ្លាំង
+Dialogue: 0,0:00:18.05,0:00:18.53,Viral,,0,0,0,,{\an5\pos(540,1460)}ព្រមគ្នា {\c&H0044D6FF&\fscx106\fscy106}ធ្វើមុខដូច{\c&H00FFFFFF&\fscx100\fscy100} ឈឺចាប់ខ្លាំង
+Dialogue: 0,0:00:18.53,0:00:19.38,Viral,,0,0,0,,{\an5\pos(540,1460)}ព្រមគ្នា ធ្វើមុខដូច {\c&H0044D6FF&\fscx106\fscy106}ឈឺចាប់ខ្លាំង{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.38,0:00:19.91,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}យកដៃ{\c&H00FFFFFF&\fscx100\fscy100} ខ្ទប់ពោះ រួចរត់ប្រណាំង
+Dialogue: 0,0:00:19.91,0:00:20.37,Viral,,0,0,0,,{\an5\pos(540,1460)}យកដៃ {\c&H0044D6FF&\fscx106\fscy106}ខ្ទប់ពោះ{\c&H00FFFFFF&\fscx100\fscy100} រួចរត់ប្រណាំង
+Dialogue: 0,0:00:20.37,0:00:21.03,Viral,,0,0,0,,{\an5\pos(540,1460)}យកដៃ ខ្ទប់ពោះ {\c&H0044D6FF&\fscx106\fscy106}រួចរត់ប្រណាំង{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.03,0:00:21.83,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ទៅបន្ទប់ទឹក{\c&H00FFFFFF&\fscx100\fscy100} លឿនដូច កីឡាករ អូឡាំពិក!
+Dialogue: 0,0:00:21.83,0:00:22.41,Viral,,0,0,0,,{\an5\pos(540,1460)}ទៅបន្ទប់ទឹក {\c&H0044D6FF&\fscx106\fscy106}លឿនដូច{\c&H00FFFFFF&\fscx100\fscy100} កីឡាករ អូឡាំពិក!
+Dialogue: 0,0:00:22.41,0:00:22.86,Viral,,0,0,0,,{\an5\pos(540,1460)}ទៅបន្ទប់ទឹក លឿនដូច {\c&H0044D6FF&\fscx106\fscy106}កីឡាករ{\c&H00FFFFFF&\fscx100\fscy100} អូឡាំពិក!
+Dialogue: 0,0:00:22.86,0:00:23.38,Viral,,0,0,0,,{\an5\pos(540,1460)}ទៅបន្ទប់ទឹក លឿនដូច កីឡាករ {\c&H0044D6FF&\fscx106\fscy106}អូឡាំពិក!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.62,0:00:24.32,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}អ្នកណាដល់មុន{\c&H00FFFFFF&\fscx100\fscy100} ចូលចាក់សោ ជាប់ភ្លាម!
+Dialogue: 0,0:00:24.32,0:00:25.07,Viral,,0,0,0,,{\an5\pos(540,1460)}អ្នកណាដល់មុន {\c&H0044D6FF&\fscx106\fscy106}ចូលចាក់សោ{\c&H00FFFFFF&\fscx100\fscy100} ជាប់ភ្លាម!
+Dialogue: 0,0:00:25.07,0:00:25.49,Viral,,0,0,0,,{\an5\pos(540,1460)}អ្នកណាដល់មុន ចូលចាក់សោ {\c&H0044D6FF&\fscx106\fscy106}ជាប់ភ្លាម!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.52,0:00:25.88,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}តាមពិត{\c&H00FFFFFF&\fscx100\fscy100} គ្មានឈឺពោះអីទេ
+Dialogue: 0,0:00:25.88,0:00:26.65,Viral,,0,0,0,,{\an5\pos(540,1460)}តាមពិត {\c&H0044D6FF&\fscx106\fscy106}គ្មានឈឺពោះអីទេ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.65,0:00:27.29,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}គឺចូលទៅអង្គុយ{\c&H00FFFFFF&\fscx100\fscy100} លេងទូរស័ព្ទ
+Dialogue: 0,0:00:27.29,0:00:28.18,Viral,,0,0,0,,{\an5\pos(540,1460)}គឺចូលទៅអង្គុយ {\c&H0044D6FF&\fscx106\fscy106}លេងទូរស័ព្ទ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.19,0:00:28.85,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ជិតមួយម៉ោង{\c&H00FFFFFF&\fscx100\fscy100} ចាំទាល់តែ
+Dialogue: 0,0:00:28.85,0:00:29.35,Viral,,0,0,0,,{\an5\pos(540,1460)}ជិតមួយម៉ោង {\c&H0044D6FF&\fscx106\fscy106}ចាំទាល់តែ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.35,0:00:29.85,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}គេលាងចាន{\c&H00FFFFFF&\fscx100\fscy100} រួច!
+Dialogue: 0,0:00:29.85,0:00:30.20,Viral,,0,0,0,,{\an5\pos(540,1460)}គេលាងចាន {\c&H0044D6FF&\fscx106\fscy106}រួច!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.52,0:00:31.42,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ឯអ្នករត់ចាញ់វិញ{\c&H00FFFFFF&\fscx100\fscy100} ត្រូវឈរមើល
+Dialogue: 0,0:00:31.42,0:00:32.00,Viral,,0,0,0,,{\an5\pos(540,1460)}ឯអ្នករត់ចាញ់វិញ {\c&H0044D6FF&\fscx106\fscy106}ត្រូវឈរមើល{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.00,0:00:32.48,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ភ្នំចាន{\c&H00FFFFFF&\fscx100\fscy100} ទាំងទឹកភ្នែក!
+Dialogue: 0,0:00:32.48,0:00:33.15,Viral,,0,0,0,,{\an5\pos(540,1460)}ភ្នំចាន {\c&H0044D6FF&\fscx106\fscy106}ទាំងទឹកភ្នែក!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.55,0:00:33.99,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ទម្រាំអ្នក{\c&H00FFFFFF&\fscx100\fscy100} ក្នុងបន្ទប់ទឹក
+Dialogue: 0,0:00:33.99,0:00:34.48,Viral,,0,0,0,,{\an5\pos(540,1460)}ទម្រាំអ្នក {\c&H0044D6FF&\fscx106\fscy106}ក្នុងបន្ទប់ទឹក{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.51,0:00:35.27,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ដើរចេញមក{\c&H00FFFFFF&\fscx100\fscy100} ចានស្អាត
+Dialogue: 0,0:00:35.27,0:00:36.04,Viral,,0,0,0,,{\an5\pos(540,1460)}ដើរចេញមក {\c&H0044D6FF&\fscx106\fscy106}ចានស្អាត{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.04,0:00:36.60,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ដាក់លើធ្នើរ{\c&H00FFFFFF&\fscx100\fscy100} អស់,
+Dialogue: 0,0:00:36.60,0:00:37.00,Viral,,0,0,0,,{\an5\pos(540,1460)}ដាក់លើធ្នើរ {\c&H0044D6FF&\fscx106\fscy106}អស់,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.09,0:00:37.46,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ហើយវានៅ{\c&H00FFFFFF&\fscx100\fscy100} ធ្វើពុតសួរថា...
+Dialogue: 0,0:00:37.46,0:00:37.89,Viral,,0,0,0,,{\an5\pos(540,1460)}ហើយវានៅ {\c&H0044D6FF&\fscx106\fscy106}ធ្វើពុតសួរថា...{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.05,0:00:38.63,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}«អូ! លាងរួច{\c&H00FFFFFF&\fscx100\fscy100} បាត់ហើយមែន?»
+Dialogue: 0,0:00:38.63,0:00:39.48,Viral,,0,0,0,,{\an5\pos(540,1460)}«អូ! លាងរួច {\c&H0044D6FF&\fscx106\fscy106}បាត់ហើយមែន?»{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.51,0:00:39.95,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}នេះហើយ{\c&H00FFFFFF&\fscx100\fscy100} យុទ្ធសាស្ត្រគេចវេន
+Dialogue: 0,0:00:39.95,0:00:40.87,Viral,,0,0,0,,{\an5\pos(540,1460)}នេះហើយ {\c&H0044D6FF&\fscx106\fscy106}យុទ្ធសាស្ត្រគេចវេន{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.87,0:00:41.50,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}លាងចាន{\c&H00FFFFFF&\fscx100\fscy100} កម្រិតកំពូល
+Dialogue: 0,0:00:41.50,0:00:42.05,Viral,,0,0,0,,{\an5\pos(540,1460)}លាងចាន {\c&H0044D6FF&\fscx106\fscy106}កម្រិតកំពូល{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:42.05,0:00:42.33,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}របស់បងប្អូន{\c&H00FFFFFF&\fscx100\fscy100} ខ្មែរ!
+Dialogue: 0,0:00:42.33,0:00:42.71,Viral,,0,0,0,,{\an5\pos(540,1460)}របស់បងប្អូន {\c&H0044D6FF&\fscx106\fscy106}ខ្មែរ!{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:42.73,0:00:43.47,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}តើអ្នកជា{\c&H00FFFFFF&\fscx100\fscy100} អ្នករត់ឈ្នះ
+Dialogue: 0,0:00:43.47,0:00:44.03,Viral,,0,0,0,,{\an5\pos(540,1460)}តើអ្នកជា {\c&H0044D6FF&\fscx106\fscy106}អ្នករត់ឈ្នះ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:44.03,0:00:44.68,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}ឬជាជនរងគ្រោះ{\c&H00FFFFFF&\fscx100\fscy100} ឈរលាងចាន?
+Dialogue: 0,0:00:44.68,0:00:45.50,Viral,,0,0,0,,{\an5\pos(540,1460)}ឬជាជនរងគ្រោះ {\c&H0044D6FF&\fscx106\fscy106}ឈរលាងចាន?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:45.74,0:00:46.43,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}បើធ្លាប់ជួប{\c&H00FFFFFF&\fscx100\fscy100} កុំភ្លេច ចុចឡៃ
+Dialogue: 0,0:00:46.43,0:00:46.82,Viral,,0,0,0,,{\an5\pos(540,1460)}បើធ្លាប់ជួប {\c&H0044D6FF&\fscx106\fscy106}កុំភ្លេច{\c&H00FFFFFF&\fscx100\fscy100} ចុចឡៃ
+Dialogue: 0,0:00:46.82,0:00:47.34,Viral,,0,0,0,,{\an5\pos(540,1460)}បើធ្លាប់ជួប កុំភ្លេច {\c&H0044D6FF&\fscx106\fscy106}ចុចឡៃ{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:47.34,0:00:47.83,Viral,,0,0,0,,{\an5\pos(540,1460)}{\c&H0044D6FF&\fscx106\fscy106}និងខមិន{\c&H00FFFFFF&\fscx100\fscy100} ប្រាប់ផង!
+Dialogue: 0,0:00:47.83,0:00:48.25,Viral,,0,0,0,,{\an5\pos(540,1460)}និងខមិន {\c&H0044D6FF&\fscx106\fscy106}ប្រាប់ផង!{\c&H00FFFFFF&\fscx100\fscy100}
