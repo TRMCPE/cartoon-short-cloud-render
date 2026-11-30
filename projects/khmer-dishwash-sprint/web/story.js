@@ -172,8 +172,8 @@ const CAMS = {
   ],
   // 12. Olympic Photo Finish! Younger Bro bursts through the red finish ribbon toward the Bathroom Door!
   s12_olympic_photo_finish: [
-    { f: 656, pos: [1.65, 1.84, 6.1], look: [1.85, 1.06, 0.25], fov: 42 },
-    { f: 707, pos: [3.25, 1.76, 5.6], look: [3.35, 1.06, -0.15], fov: 40, ease: 'easeOut' },
+    { f: 656, pos: [1.55, 1.86, 6.8], look: [1.80, 1.06, 0.15], fov: 43 },
+    { f: 707, pos: [3.05, 1.78, 6.3], look: [3.15, 1.06, -0.20], fov: 41, ease: 'easeOut' },
   ],
   // 13. SLAM & LOCK! Bathroom door slams shut with Golden Padlock right in Older Bro's panicked face!
   s13_bathroom_slam_lock: [
@@ -459,10 +459,10 @@ export const actorsAt = (f, T) => {
       const stO = walk(f, 611, 3.6, 0.85).phase;
       const stY = walk(f + 4, 611, 3.8, 0.85).phase;
       return [
-        charStand('olderBro', lerp(1.15, 2.85, u), 0.24, {
+        charStand('olderBro', lerp(1.32, 3.02, u), 0.24, {
           expr: 'sprintGrit', facing: 1, pose: 'sprintBelly', run: true, step: stO, tilt: 15, sweatDrop: true,
         }),
-        charStand('youngerBro', lerp(1.85, 3.85, u), 0.42, {
+        charStand('youngerBro', lerp(1.92, 3.82, u), 0.42, {
           expr: 'grin', facing: 1, pose: 'sprintBelly', run: true, step: stY, tilt: 17,
         }),
       ];
@@ -602,60 +602,60 @@ export const fxAt = (f, T) => {
 
   switch (S.id) {
     case 's01_hook_baffled_doctor':
-      return [badge('medMysteryBadge', -0.02, 1.92, 0.56, 0.56, { pop: M.back(ramp(f, 4, 20)) })];
+      return [badge('medMysteryBadge', -0.02, 1.96, 0.58, 0.66)];
 
     case 's02_hook_dishwash_stomachache':
-      return [badge('bellyAcheBolt', 0.22, 1.88, -0.40, 0.54, { pop: M.back(ramp(f, 82, 98)) })];
+      return [badge('bellyAcheBolt', 0.22, 1.92, -0.40, 0.62, { pop: M.back(ramp(f, 80, 94)) })];
 
     case 's04_healthy_laughing_siblings':
-      return [badge('health100Badge', -3.60, 1.76, -0.48, 0.54, { pop: M.back(ramp(f, 244, 260)) })];
+      return [badge('health100Badge', -3.60, 1.80, -0.48, 0.62, { pop: M.back(ramp(f, 242, 256)) })];
 
     case 's07_mom_glare_dirty_sink':
-      return [badge('momAlertEye', -1.08, 1.96, -0.54, 0.50, { pop: M.back(ramp(f, 380, 396)) })];
+      return [badge('momAlertEye', -1.08, 1.98, -0.54, 0.58, { pop: M.back(ramp(f, 378, 392)) })];
 
     case 's08_escape_war_begins':
-      return [badge('escapeWarClash', -3.60, 1.76, -0.42, 0.58, { pop: M.back(ramp(f, 444, 460)) })];
+      return [badge('escapeWarClash', -3.60, 1.78, -0.40, 0.62, { pop: M.back(ramp(f, 443, 457)) })];
 
     case 's10_oscar_pain_clutch_belly':
-      return [badge('bellyAcheBolt', -3.55, 1.84, -0.28, 0.52, { pop: M.back(ramp(f, 544, 560)) })];
+      return [badge('bellyAcheBolt', -3.55, 1.88, -0.28, 0.58, { pop: M.back(ramp(f, 542, 556)) })];
 
     case 's12_olympic_photo_finish': {
       const u = ramp(f, 656, 707);
-      return [badge('olympicStopwatch', lerp(1.85, 3.55, u), 1.92, 0.52, 0.52)];
+      return [badge('olympicStopwatch', lerp(1.85, 3.45, u), 1.96, 0.52, 0.60)];
     }
 
     case 's13_bathroom_slam_lock':
       if (f < 728) return [];
-      return [badge('padlockBadge', 4.38, 1.84, -0.88, 0.54, { pop: M.back(ramp(f, 728, 742)) })];
+      return [badge('padlockBadge', 4.38, 1.86, -0.88, 0.60, { pop: M.back(ramp(f, 728, 740)) })];
 
     case 's15_scrolling_phone_chill':
-      return [badge('phoneFunBubble', 4.35, 1.76, -1.42, 0.52, { pop: M.back(ramp(f, 804, 818)) })];
+      return [badge('phoneFunBubble', 4.35, 1.80, -1.42, 0.58, { pop: M.back(ramp(f, 802, 815)) })];
 
     case 's16_one_hour_clock_wait':
-      return [badge('oneHourClock', 4.35, 1.84, -1.42, 0.54, { pop: M.back(ramp(f, 850, 866)) })];
+      return [badge('oneHourClock', 4.35, 1.88, -1.42, 0.62, { pop: M.back(ramp(f, 848, 862)) })];
 
     case 's17_loser_tears_dish_mountain':
-      return [badge('sadRainCloud', -0.62, 1.94, -0.44, 0.56, { pop: M.back(ramp(f, 920, 936)) })];
+      return [badge('sadRainCloud', -0.62, 1.98, -0.44, 0.66, { pop: M.back(ramp(f, 917, 932)) })];
 
     case 's19_sparkling_clean_rack':
-      return [badge('cleanSparkles', 0.78, 1.56, -0.88, 0.56, { pop: M.back(ramp(f, 1060, 1076)) })];
+      return [badge('cleanSparkles', 0.80, 1.62, -0.88, 0.68, { pop: M.back(ramp(f, 1058, 1072)) })];
 
     case 's21_oh_already_washed_quote':
-      return [badge('questionOhBubble', 0.56, 1.88, -0.40, 0.52, { pop: M.back(ramp(f, 1143, 1157)) })];
+      return [badge('questionOhBubble', 0.56, 1.90, -0.40, 0.58, { pop: M.back(ramp(f, 1142, 1154)) })];
 
     case 's22_supreme_strategy_trophy':
-      return [badge('strategyCrown', 0.46, 1.96, 0.52, 0.56, { pop: M.back(ramp(f, 1190, 1206)) })];
+      return [badge('strategyCrown', 0.46, 1.98, 0.54, 0.66, { pop: M.back(ramp(f, 1188, 1202)) })];
 
     case 's23_winner_vs_victim':
       return [
-        badge('strategyCrown', -0.48, 1.94, 0.52, 0.52, { pop: M.back(ramp(f, 1286, 1302)) }),
-        badge('spongeVictimBadge', 0.48, 1.94, 0.52, 0.52, { pop: M.back(ramp(f, 1312, 1328)) }),
+        badge('strategyCrown', -0.48, 1.98, 0.54, 0.62, { pop: M.back(ramp(f, 1284, 1298)) }),
+        badge('spongeVictimBadge', 0.48, 1.98, 0.54, 0.62, { pop: M.back(ramp(f, 1306, 1320)) }),
       ];
 
     case 's24_like_comment_finale':
       return [
-        badge('likeBadge', -0.58, 2.02, 0.56, 0.58, { pop: M.back(ramp(f, 1375, 1392)) }),
-        badge('commentBadge', 0.58, 2.02, 0.56, 0.58, { pop: M.back(ramp(f, 1392, 1408)) }),
+        badge('likeBadge', -0.60, 2.08, 0.58, 0.72, { pop: M.back(ramp(f, 1372, 1386)) }),
+        badge('commentBadge', 0.60, 2.08, 0.58, 0.72, { pop: M.back(ramp(f, 1386, 1400)) }),
       ];
 
     default:

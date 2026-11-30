@@ -1427,14 +1427,14 @@ export const familyChar = (p, roleKey, opts = {}) => {
     p.dot(tcx - 20 * u, tcy + 8 * u, 5.6 * u, skin);
   } else if (pose === "sadSponge") {
     // Yellow dishwashing gloves + soapy sponge drooping sadly
-    const lx = tcx - 32 * u, ly = hipY + 2 * u;
-    p.stroke(curve(shL, [shL[0] - 16 * u, tcy + 16 * u], [lx, ly]), 5.6 * u, armCol);
-    p.ell(lx, ly, 7.2 * u, 5.8 * u, "#ffe14d", 2.6 * u);
+    const lx = tcx - 44 * u, ly = hipY - 4 * u;
+    p.stroke(curve(shL, [shL[0] - 20 * u, tcy + 14 * u], [lx, ly]), 5.6 * u, armCol);
+    p.ell(lx, ly, 7.5 * u, 6.0 * u, "#ffe14d", 2.6 * u);
 
-    const rx_ = tcx + 46 * u, ry = tcy + 8 * u + Math.sin(wv * 1.8) * 3 * u;
+    const rx_ = tcx + 48 * u, ry = tcy + 8 * u + Math.sin(wv * 1.8) * 3 * u;
     p.stroke(curve(shR, [shR[0] + 20 * u, tcy + 12 * u], [rx_, ry]), 5.6 * u, armCol);
     drawSpongeProp(p, rx_ + 8 * u, ry - 2 * u, u * 1.15, wv);
-    p.ell(rx_, ry, 7.2 * u, 5.8 * u, "#ffe14d", 2.6 * u);
+    p.ell(rx_, ry, 7.5 * u, 6.0 * u, "#ffe14d", 2.6 * u);
   } else if (pose === "tiredSponge") {
     // Wiping forehead sweat with left hand, holding sponge in right hand
     const wx = cx - 22 * u, wy = hc - 18 * u;

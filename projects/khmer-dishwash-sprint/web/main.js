@@ -186,13 +186,13 @@ let bathFrontFacadeGroup, bathDoorPivot, doorPadlockGroup, finishRibbonGroup;
     add(box(1.40, 0.10, 0.18), M.beam, wx, 1.28, -2.67, houseG);
   }
 
-  // Porch beam & clean terracotta hipped roof (high at y = 3.76, short front overhang z = -0.85 so warm sun lights actors!)
-  add(tbox(15.2, 0.22, 3.2, 2), M.white, 0, 3.76, -2.10, houseG);
+  // Porch beam & clean terracotta hipped roof (cast: false so warm sunlight evenly illuminates wall, clock & actors!)
+  add(tbox(15.2, 0.22, 3.2, 2), M.white, 0, 3.76, -2.10, houseG, { cast: false });
   for (const s of [-1, 1]) {
-    const rf = add(tbox(15.8, 0.22, 3.6, 2), M.roof, 0, 4.75, -2.35 + s * 1.55, houseG);
+    const rf = add(tbox(15.8, 0.22, 3.6, 2), M.roof, 0, 4.75, -2.35 + s * 1.55, houseG, { cast: false });
     rf.rotation.x = s * 0.52;
   }
-  add(box(15.9, 0.16, 0.26), M.white, 0, 5.55, -2.35, houseG);
+  add(box(15.9, 0.16, 0.26), M.white, 0, 5.55, -2.35, houseG, { cast: false });
 
   // --------------------------------------------------------------------------
   // ZONE A: KHMER FAMILY DINING TABLE & CHAIRS (x = -3.60, z = -0.62)
@@ -688,8 +688,8 @@ function updateWorldState(S, f) {
       const ph = ((f * 0.065) + idx / 3) % 1;
       rm.position.set(ax, ay, az);
       rm.quaternion.copy(camera.quaternion);
-      rm.scale.setScalar(0.65 + ph * 2.4);
-      rm.material.opacity = (1 - ph) * 0.78;
+      rm.scale.setScalar(0.45 + ph * 1.45);
+      rm.material.opacity = (1 - ph) * 0.55;
     });
   } else {
     alertRings.forEach((rm) => { rm.visible = false; });

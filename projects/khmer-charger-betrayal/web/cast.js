@@ -415,19 +415,27 @@ const drawBatteryCard = (p, cx, cy, pct, charging = false) => {
   // Inner battery level bar
   const barW = Math.max(18, Math.round(236 * (pct / 100)));
   p.poly(rrect(cx - 118, cy - 52, cx - 118 + barW, cy + 52, 16), fillCol, 0);
+  if (charging) {
+    const bx = cx - 84, by = cy;
+    p.poly([
+      [bx + 8, by - 36], [bx - 18, by + 2], [bx + 2, by + 2],
+      [bx - 10, by + 38], [bx + 20, by - 4], [bx + 2, by - 4],
+    ], CB_GOLD, 5);
+  }
   // Crisp numeric text
   const g = p.g;
   g.save();
-  g.font = "900 66px 'DejaVu Sans', Arial, sans-serif";
+  g.font = "900 64px 'DejaVu Sans', Arial, sans-serif";
   g.textAlign = "center";
   g.textBaseline = "middle";
   g.lineWidth = 11;
   g.strokeStyle = INK;
   g.lineJoin = "round";
-  const label = (charging ? "⚡" : "") + `${pct}%`;
-  g.strokeText(label, cx, cy + 3);
+  const tx = charging ? cx + 20 : cx;
+  const label = `${pct}%`;
+  g.strokeText(label, tx, cy + 3);
   g.fillStyle = WHITE;
-  g.fillText(label, cx, cy + 3);
+  g.fillText(label, tx, cy + 3);
   g.restore();
 };
 
