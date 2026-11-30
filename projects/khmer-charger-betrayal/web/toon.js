@@ -1046,14 +1046,17 @@ const drawShoulderTowel = (p, tcx, chin, HH, u, ow) => {
   p.band([[tcx + 19 * u, yTop + 44 * u], [tcx + 34 * u, yTop + 44 * u]], CB_SKY, 4 * u, 0);
 };
 
-/** Cartoon Ear Steam Jets on Character Card («ហុយផ្សែងតាមត្រចៀក») */
+/** Cartoon Ear Steam Jets on Character Card («ហុយផ្សែងតាមត្រចៀក») — angled diagonally so 100% inside 600px card! */
 const drawEarSteamJets = (p, cx, hc, H, u, wv) => {
   const puff = (Math.sin(wv * 3.2) + 1) * 0.5;
   for (const s of [-1, 1]) {
-    const bx = cx + s * (H.a + 8 * u), by = hc - 4 * u;
-    p.stroke([[bx, by], [bx + s * (28 + puff * 14) * u, by - 10 * u]], 7 * u, WHITE);
-    p.ell(bx + s * (34 + puff * 18) * u, by - 14 * u, 16 * u, 13 * u, WHITE, 3.2 * u);
-    p.ell(bx + s * (54 + puff * 24) * u, by - 22 * u, 21 * u, 17 * u, WHITE, 3.2 * u);
+    const bx = cx + s * (H.a + 4 * u), by = hc - 8 * u;
+    const x1 = bx + s * (22 + puff * 10) * u, y1 = by - (20 + puff * 10) * u;
+    const x2 = bx + s * (38 + puff * 14) * u, y2 = by - (40 + puff * 16) * u;
+    p.stroke([[bx, by], [x1, y1]], 7 * u, INK);
+    p.stroke([[bx, by], [x1, y1]], 4.5 * u, WHITE);
+    p.ell(x1, y1, 14 * u, 12 * u, WHITE, 3.2 * u);
+    p.ell(x2, y2, 19 * u, 16 * u, WHITE, 3.2 * u);
   }
 };
 

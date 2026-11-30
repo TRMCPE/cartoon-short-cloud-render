@@ -218,13 +218,13 @@ const CAMS = {
   ],
   // 22. Comedic Side-by-Side Punchline: Sad 4% Older Bro vs. Victorious 98% Younger Bro!
   s22_charge_first_punch: [
-    { f: 1265, pos: [-0.22, 1.82, 6.6], look: [0.0, 1.10, 2.05], fov: 42 },
-    { f: 1322, pos: [0.22,  1.76, 6.0], look: [0.0, 1.10, 2.05], fov: 40, ease: 'easeOut' },
+    { f: 1265, pos: [-0.22, 1.84, 7.3], look: [0.0, 1.10, 2.05], fov: 42 },
+    { f: 1322, pos: [0.22,  1.78, 6.7], look: [0.0, 1.10, 2.05], fov: 41, ease: 'easeOut' },
   ],
   // 23. Sunset Viewer Question: Older Bro holds up the white charger plug & asks the audience!
   s23_viewer_question: [
-    { f: 1323, pos: [-0.20, 1.78, 6.3], look: [0.0, 1.08, 2.05], fov: 41 },
-    { f: 1395, pos: [0.20,  1.72, 5.8], look: [0.0, 1.08, 2.05], fov: 39 },
+    { f: 1323, pos: [-0.20, 1.80, 7.0], look: [0.0, 1.08, 2.05], fov: 42 },
+    { f: 1395, pos: [0.20,  1.74, 6.5], look: [0.0, 1.08, 2.05], fov: 40 },
   ],
   // 24. Cheerful Sunset Crane Pullback over the Khmer house + Like & Comment CTA badges!
   s24_like_comment_finale: [
@@ -465,14 +465,14 @@ export const actorsAt = (f, T) => {
 
     case 's22_charge_first_punch':
       return [
-        siblingStand('olderBro', -0.54, 2.05, { expr: 'sadSlump', facing: 0, pose: 'sadLowPhone' }),
-        siblingStand('youngerBro', 0.54, 2.05, { expr: 'laugh', facing: 0, pose: 'victoryHighPhone' }),
+        siblingStand('olderBro', -0.46, 2.05, { expr: 'sadSlump', facing: 0, pose: 'sadLowPhone' }),
+        siblingStand('youngerBro', 0.46, 2.05, { expr: 'laugh', facing: 0, pose: 'victoryHighPhone' }),
       ];
 
     case 's23_viewer_question':
       return [
-        siblingStand('olderBro', -0.48, 2.05, { expr: 'questionLook', facing: 0, pose: 'askViewerCharger' }),
-        siblingStand('youngerBro', 0.48, 2.05, { expr: 'grin', facing: -1, pose: 'victoryHighPhone' }),
+        siblingStand('olderBro', -0.44, 2.05, { expr: 'questionLook', facing: 0, pose: 'askViewerCharger' }),
+        siblingStand('youngerBro', 0.46, 2.05, { expr: 'grin', facing: -1, pose: 'aloofExcuse' }),
       ];
 
     case 's24_like_comment_finale':
@@ -516,7 +516,7 @@ export const fxAt = (f, T) => {
       return [badge('brokenHeartBolt', -0.90, 1.84, -0.58, 0.56, { pop: M.back(ramp(f, 55, 68)) })];
 
     case 's04_hook_12pct_victim':
-      return [badge('batteryLow', -1.78, 1.24, -1.16, 0.56, { pct: 12, pop: M.back(ramp(f, 145, 160)) })];
+      return [badge('batteryLow', -1.78, 1.48, -1.16, 0.56, { pct: 12, pop: M.back(ramp(f, 145, 160)) })];
 
     case 's05_hook_89pct_thief':
       return [badge('batteryHigh', 1.72, 1.48, -1.14, 0.56, { pct: 89, pop: M.back(ramp(f, 195, 212)) })];
@@ -556,12 +556,12 @@ export const fxAt = (f, T) => {
 
     case 's22_charge_first_punch':
       return [
-        badge('batteryLow', -0.54, 1.86, 2.12, 0.52, { pct: 4, pop: M.back(ramp(f, 1268, 1282)) }),
-        badge('batteryHigh', 0.54, 1.88, 2.12, 0.54, { pct: 98, pop: M.back(ramp(f, 1280, 1294)) }),
+        badge('batteryLow', -0.46, 1.86, 2.12, 0.52, { pct: 4, pop: M.back(ramp(f, 1268, 1282)) }),
+        badge('batteryHigh', 0.46, 1.88, 2.12, 0.54, { pct: 98, pop: M.back(ramp(f, 1280, 1294)) }),
       ];
 
     case 's23_viewer_question':
-      return [badge('questionBadge', -0.48, 1.86, 2.12, 0.52, { pop: M.back(ramp(f, 1326, 1342)) })];
+      return [badge('questionBadge', -0.44, 1.86, 2.12, 0.52, { pop: M.back(ramp(f, 1326, 1342)) })];
 
     case 's24_like_comment_finale':
       return [

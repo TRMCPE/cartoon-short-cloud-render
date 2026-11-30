@@ -176,13 +176,13 @@ let phoneBGroup, phoneBScreen, chargerRigRight;
   add(box(1.20, 1.02, 0.06), M.skyTrim, -0.05, 1.92, -1.58, houseG);
   add(box(1.50, 0.09, 0.16), M.beam, -0.05, 1.28, -1.57, houseG);
 
-  // Shortened roof overhang (front at z = -1.15) so full warm sunlight illuminates room & faces!
-  add(tbox(12.3, 0.20, 2.8, 2), M.white, 0, 3.70, -2.55, houseG);
+  // Clean roof overhang (cast: false on high roof slabs so warm toon sun lights the entire room wall cleanly!)
+  add(tbox(12.3, 0.20, 2.8, 2), M.white, 0, 3.70, -2.55, houseG, { cast: false });
   for (const s of [-1, 1]) {
-    const rf = add(tbox(12.8, 0.22, 3.2, 2), M.roof, 0, 4.60, -2.65 + s * 1.40, houseG);
+    const rf = add(tbox(12.8, 0.22, 3.2, 2), M.roof, 0, 4.60, -2.65 + s * 1.40, houseG, { cast: false });
     rf.rotation.x = s * 0.50;
   }
-  add(box(12.9, 0.16, 0.26), M.white, 0, 5.34, -2.65, houseG);
+  add(box(12.9, 0.16, 0.26), M.white, 0, 5.34, -2.65, houseG, { cast: false });
 
   // Helper to build an unmistakable Rollo Wall Power Socket at (sx, 1.05, -1.61)
   const buildSocket = (sx) => {
@@ -232,17 +232,17 @@ let phoneBGroup, phoneBScreen, chargerRigRight;
   ]);
   add(new THREE.TubeGeometry(curveL, 20, 0.016, 8, false), M.plugWhite, 0, 0, 0, chargerRigLeft);
 
-  // Unplugged dangling cable resting loosely off Left Table A when charger is stolen/pulled!
+  // Unplugged dangling cable hanging cleanly over the front edge of Left Table A (zero leg intersection!)
   unpluggedCordLeft = new THREE.Group();
   houseG.add(unpluggedCordLeft);
   const curveUnplug = new THREE.CatmullRomCurve3([
-    new THREE.Vector3(-1.62, 0.57, -1.24),
-    new THREE.Vector3(-1.42, 0.56, -1.12),
-    new THREE.Vector3(-1.34, 0.34, -1.02),
-    new THREE.Vector3(-1.36, 0.12, -1.00),
+    new THREE.Vector3(-1.60, 0.575, -1.20),
+    new THREE.Vector3(-1.52, 0.570, -1.03),
+    new THREE.Vector3(-1.50, 0.360, -0.98),
+    new THREE.Vector3(-1.52, 0.150, -0.99),
   ]);
   add(new THREE.TubeGeometry(curveUnplug, 18, 0.015, 8, false), M.plugWhite, 0, 0, 0, unpluggedCordLeft);
-  add(box(0.055, 0.035, 0.075), M.metalProng, -1.62, 0.575, -1.24, unpluggedCordLeft);
+  add(box(0.055, 0.035, 0.075), M.metalProng, -1.60, 0.578, -1.21, unpluggedCordLeft);
 
   // ---- CENTER LOUNGE COUCH (x = -0.05, z = -1.30): Gaming Daybed ----
   const couchG = new THREE.Group();
