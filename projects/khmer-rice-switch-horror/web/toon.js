@@ -1,4 +1,4 @@
-﻿// Our own flat 2D cartoon cast (riflemen, officer, townsfolk, kid, parent) + 2D effects, drawn on a canvas.
+// Our own flat 2D cartoon cast (riflemen, officer, townsfolk, kid, parent) + 2D effects, drawn on a canvas.
 // Construction v2 (characters.md, our own cast): superellipse heads (pointed crown 1.75 / full jaw 2.3, chin taper,
 // seeded side bulge + tilt), bean torsos, single-stroke limbs with ink-dot hands, a thick-thin plum outline weighted
 // away from the light, soft painted crescents, deadpan lidded eyes, no blush, no catchlights.
@@ -1703,4 +1703,3 @@ export const fxIconCard = (p, kind, opts = {}) => {
     for (const dx of [-32, 0, 32]) p.dot(cx + dx, cy - 6, 11, WHITE);
   }
 };
-

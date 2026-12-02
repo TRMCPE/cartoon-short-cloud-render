@@ -856,20 +856,12 @@ window.renderFrame = (f) => {
   // Pass D: Razor-sharp output (cinf === 0)
   dofU.focus.value = D.focus;
   dofU.cinf.value = D.cinf;
-  dofU.near.value = D.near || 1;
+  dofU.near.value = D.near ?? 1;
   renderer.setRenderTarget(null);
   renderer.render(dofScene, fsCam);
+  return true;
 };
 
-// Interactive preview scrub support
-if (!new URLSearchParams(location.search).has('render')) {
-  let f = 0;
-  const loop = () => {
-    window.renderFrame(f);
-    f = (f + 1) % TOTAL;
-    requestAnimationFrame(loop);
-  };
-  loop();
-}
 window.TOTAL = TOTAL;
 window.SHOTS = SHOTS;
+window.ready = true;
