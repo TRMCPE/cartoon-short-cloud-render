@@ -1465,9 +1465,9 @@ export const castChar = (p, roleKey, opts = {}) => {
     p.stroke(curve(shB, [shB[0] - dir * 14 * u, tcy + 10 * u], [tcx - dir * 22 * u, hipY - 4 * u]), 5.4 * u, armCol);
     p.dot(tcx - dir * 22 * u, hipY - 4 * u, 5.5 * u, skin);
 
-    const dx = tcx + dir * 56 * u, dy = tcy - 6 * u + Math.sin(wv * 4.5) * 3 * u;
-    p.stroke(curve(shF, [shF[0] + dir * 22 * u, tcy + 4 * u], [dx, dy + 14 * u]), 5.8 * u, armCol);
-    drawHairdryerProp(p, dx + dir * 6 * u, dy, u * 1.16, dir, wv, true);
+    const dx = tcx + dir * 50 * u, dy = chin + 4 * u + Math.sin(wv * 4.5) * 3 * u;
+    p.stroke(curve(shF, [shF[0] + dir * 22 * u, chin + 20 * u], [dx, dy + 14 * u]), 5.8 * u, armCol);
+    drawHairdryerProp(p, dx + dir * 6 * u, dy, u * 1.14, dir, wv, true);
     p.dot(dx, dy + 14 * u, 6.0 * u, skin);
   } else if (pose === "hideDryerBack") {
     const shF = dir > 0 ? shR : shL;
@@ -1526,22 +1526,22 @@ export const castChar = (p, roleKey, opts = {}) => {
     p.dot(tcx - 20 * u, tcy + 8 * u, 5.6 * u, skin);
   } else if (pose === "momBroomChase") {
     const shBroom = dir > 0 ? shR : shL, shPump = dir > 0 ? shL : shR;
-    const pump = Math.sin(Math.PI * 2 * step) * 26 * u;
+    const pump = Math.sin(Math.PI * 2 * step) * 24 * u;
     const px = shPump[0] - dir * 18 * u + pump, py = tcy + 6 * u;
     p.stroke(curve(shPump, [shPump[0] - dir * 12 * u, tcy + 12 * u], [px, py]), 5.6 * u, armCol);
     p.dot(px, py, 5.8 * u, skin);
 
-    const sw = Math.sin(wv * 4.2) * 0.22;
-    const bx = shBroom[0] + dir * 28 * u, by = hc - 18 * u;
-    p.stroke(curve(shBroom, [shBroom[0] + dir * 22 * u, chin + 4 * u], [bx, by]), 6.0 * u, armCol);
-    drawKhmerBroomProp(p, bx, by, u * 1.15, dir * (0.45 + sw));
+    const sw = Math.sin(wv * 4.2) * 0.16;
+    const bx = shBroom[0] + dir * 14 * u, by = hc - 24 * u;
+    p.stroke(curve(shBroom, [shBroom[0] + dir * 20 * u, chin], [bx, by]), 6.0 * u, armCol);
+    drawKhmerBroomProp(p, bx, by, u * 1.08, -dir * (0.18 + sw));
     p.dot(bx, by, 6.4 * u, skin);
   } else if (pose === "momProudBroom") {
     p.stroke(curve(shL, [shL[0] - 18 * u, tcy + 8 * u], [tcx - 28 * u, hipY - 2 * u]), 5.5 * u, armCol);
     p.dot(tcx - 28 * u, hipY - 2 * u, 5.6 * u, skin);
-    const bx = tcx + 52 * u, by = tcy + 6 * u;
-    p.stroke(curve(shR, [shR[0] + 20 * u, tcy + 6 * u], [bx, by]), 5.6 * u, armCol);
-    drawKhmerBroomProp(p, bx + 4 * u, by + 32 * u, u * 1.08, 0.12);
+    const bx = tcx + 38 * u, by = tcy + 6 * u;
+    p.stroke(curve(shR, [shR[0] + 18 * u, tcy + 6 * u], [bx, by]), 5.6 * u, armCol);
+    drawKhmerBroomProp(p, bx + 2 * u, by + 30 * u, u * 1.04, 0.06);
     p.dot(bx, by, 6.0 * u, skin);
   } else if (pose === "shrugQuestion") {
     for (const [s, sh] of [[-1, shL], [1, shR]]) {

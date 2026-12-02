@@ -150,7 +150,7 @@ const world = new THREE.Group();
 scene.add(world);
 
 // 1. Clean Rollo Lawn & Front Driveway Path
-const lawn = add(new THREE.PlaneGeometry(480, 480), M.grass, 0, DECK - 0.02, 0, world, { cast: false });
+const lawn = add(new THREE.PlaneGeometry(480, 480), M.grass, 0, DECK - 0.02, 0, world, { cast: false, receive: false });
 lawn.rotation.x = -Math.PI / 2;
 
 const frontWalk = add(new THREE.PlaneGeometry(22.0, 3.2), M.path, -1.0, DECK + 0.004, 3.15, world, { cast: false });
@@ -341,11 +341,11 @@ let clockHourHand, clockMinHand;
     cookerLidPivot = new THREE.Group();
     cookerLidPivot.position.set(0, 0.36, -0.24);
     cookerG.add(cookerLidPivot);
-    add(new THREE.CylinderGeometry(0.25, 0.27, 0.06, 24), M.porcelain, 0, 0.03, 0.24, cookerLidPivot);
-    add(new THREE.SphereGeometry(0.24, 22, 10, 0, Math.PI * 2, 0, 0.55), M.porcelain, 0, 0.01, 0.24, cookerLidPivot);
-    // Bridge top handle + silver steam cap
-    add(box(0.16, 0.04, 0.06), M.darkSlate, 0, 0.12, 0.24, cookerLidPivot);
-    add(new THREE.CylinderGeometry(0.038, 0.038, 0.03, 12), M.chrome, 0.09, 0.09, 0.16, cookerLidPivot);
+    add(new THREE.CylinderGeometry(0.25, 0.27, 0.055, 24), M.porcelain, 0, 0.028, 0.24, cookerLidPivot);
+    add(new THREE.CylinderGeometry(0.19, 0.245, 0.045, 24), M.porcelain, 0, 0.075, 0.24, cookerLidPivot);
+    // Bridge top handle + silver steam cap (flush with dome!)
+    add(box(0.16, 0.038, 0.058), M.darkSlate, 0, 0.115, 0.24, cookerLidPivot);
+    add(new THREE.CylinderGeometry(0.036, 0.036, 0.028, 12), M.chrome, 0.09, 0.102, 0.16, cookerLidPivot);
 
     // Front Control Panel (facing +Z straight toward camera!)
     const panelG = new THREE.Group();
@@ -396,9 +396,9 @@ let clockHourHand, clockMinHand;
   cordArc.rotation.z = 0.28;
   add(box(0.08, 0.055, 0.06), M.cordBlack, 0.92, 1.13, -0.07, plugPluggedGroup);
 
-  // Round Wall Clock above Kitchen («ពីរម៉ោងក្រោយមក»!)
+  // Round Wall Clock above Right Side of Kitchen (clear of central Rice Cooker badges!)
   const clockG = new THREE.Group();
-  clockG.position.set(0.15, 2.30, -2.66);
+  clockG.position.set(0.92, 2.38, -2.66);
   houseG.add(clockG);
   add(new THREE.CylinderGeometry(0.34, 0.34, 0.06, 24), M.coral, 0, 0, 0, clockG).rotation.x = Math.PI / 2;
   add(new THREE.CylinderGeometry(0.28, 0.28, 0.07, 24), M.porcelain, 0, 0, 0.005, clockG).rotation.x = Math.PI / 2;
@@ -462,6 +462,8 @@ let clockHourHand, clockMinHand;
     add(new THREE.SphereGeometry(1.25 * s, 12, 10), M.canopyB, 0.95 * s, h * 0.60, 0.35, g).scale.set(1.05, 0.80, 1.0);
   };
   cleanTree(-8.4, -4.5, 6.6, 1.0);
+  cleanTree(-4.8, -7.8, 6.8, 1.04);
+  cleanTree(-1.8, -8.4, 6.4, 0.96);
   cleanTree(8.6, -4.2, 6.5, 0.96);
   cleanTree(-13.5, -9.5, 7.4, 1.1);
   cleanTree(13.2, -9.8, 7.2, 1.08);

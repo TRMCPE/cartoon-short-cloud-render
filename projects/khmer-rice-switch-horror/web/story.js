@@ -121,8 +121,8 @@ const KICKS = [
 const CAMS = {
   // 1. Frame-0 Hook: Dramatic push onto Mom riding her 3D red scooter at the front gate with glowing headlight!
   s01_hook_moto_headlight: [
-    { f: 0,  pos: [-3.95, 1.82, 6.2], look: [-4.35, 1.02, 0.25], fov: 41 },
-    { f: 53, pos: [-4.15, 1.70, 5.2], look: [-4.30, 1.02, 0.25], fov: 39, ease: 'easeOut' },
+    { f: 0,  pos: [-4.15, 1.84, 6.5], look: [-4.25, 1.04, 0.25], fov: 42 },
+    { f: 53, pos: [-3.95, 1.72, 5.5], look: [-4.05, 1.04, 0.25], fov: 40, ease: 'easeOut' },
   ],
   // 2. Horror Movie Scream: Tight dramatic push onto kidYou pressing hands to cheeks in terror!
   s02_hook_horror_scream: [
@@ -136,13 +136,13 @@ const CAMS = {
   ],
   // 4. Morning at Front Gate: Mom with market bag beside parked scooter wagging finger at kidYou!
   s04_mom_market_depart: [
-    { f: 193, pos: [-3.45, 1.88, 6.3], look: [-3.55, 1.08, 0.45], fov: 42 },
-    { f: 250, pos: [-3.25, 1.80, 5.6], look: [-3.52, 1.08, 0.45], fov: 40 },
+    { f: 193, pos: [-3.50, 1.86, 6.2], look: [-3.48, 1.08, 0.46], fov: 42 },
+    { f: 250, pos: [-3.38, 1.78, 5.6], look: [-3.46, 1.08, 0.46], fov: 40 },
   ],
-  // 5. Stern Hungry Order: Punchy push-in on Mom pointing with Steaming Hot Rice Bowl Speech Bubble!
+  // 5. Stern Hungry Order: Clean solo push-in on Mom pointing with Steaming Hot Rice Bowl Speech Bubble!
   s05_mom_hungry_command: [
-    { f: 251, pos: [-3.55, 1.76, 5.2], look: [-3.72, 1.12, 0.45], fov: 39 },
-    { f: 323, pos: [-3.68, 1.68, 4.5], look: [-3.75, 1.12, 0.45], fov: 37, ease: 'easeOut' },
+    { f: 251, pos: [-3.82, 1.76, 5.1], look: [-3.88, 1.14, 0.46], fov: 39 },
+    { f: 323, pos: [-3.88, 1.68, 4.4], look: [-3.90, 1.14, 0.46], fov: 37, ease: 'easeOut' },
   ],
   // 6. Obedient Salute: kidYou in bright sunny kitchen giving crisp forehead salute & thumbs-up!
   s06_obedient_salute: [
@@ -171,8 +171,8 @@ const CAMS = {
   ],
   // 11. Two Hours Later: Wall Clock spinning rapidly over the untouched YELLOW-lit rice cooker!
   s11_two_hours_clock_spin: [
-    { f: 515, pos: [0.15, 2.02, 5.2], look: [0.15, 1.56, -1.65], fov: 41 },
-    { f: 542, pos: [0.15, 1.94, 4.6], look: [0.15, 1.58, -1.75], fov: 39, ease: 'easeOut' },
+    { f: 515, pos: [0.42, 2.02, 5.4], look: [0.45, 1.62, -1.65], fov: 41 },
+    { f: 542, pos: [0.45, 1.94, 4.8], look: [0.48, 1.64, -1.75], fov: 39, ease: 'easeOut' },
   ],
   // 12. Mom's Scooter Turns Into Front Gate! Gate swings wide as Mom rides in with full market basket!
   s12_mom_moto_turns_gate: [
@@ -284,16 +284,19 @@ export const worldAt = (f) => {
   if (S.id === 's01_hook_moto_headlight') {
     const u = M.easeOut(ramp(f, 0, 48));
     gateAngle = -74;
-    motoPos = [lerp(-5.35, -4.15, u), 0, 0.25];
+    motoPos = [lerp(-4.38, -3.72, u), 0, 0.25];
     motoYaw = 0;
     motoWheelSpin = f * 0.28;
     motoBeamOn = true;
     motoHasMarketBag = true;
-  } else if (S.id === 's04_mom_market_depart' || S.id === 's05_mom_hungry_command') {
+  } else if (S.id === 's04_mom_market_depart') {
     gateAngle = -68;
-    motoPos = [-4.65, 0, 0.45];
-    motoYaw = 180; // facing outward ready to ride to market!
+    motoPos = [-5.25, 0, -0.25];
+    motoYaw = 180;
     motoHasMarketBag = false;
+  } else if (S.id === 's05_mom_hungry_command') {
+    gateAngle = -68;
+    motoVisible = false;
   } else if (f >= 324 && f <= 542) {
     // Mom is away at the market!
     motoVisible = false;
@@ -436,7 +439,7 @@ export const actorsAt = (f, T) => {
   switch (S.id) {
     case 's01_hook_moto_headlight': {
       const u = M.easeOut(ramp(f, 0, 48));
-      const mx = lerp(-5.35, -4.15, u);
+      const mx = lerp(-4.38, -3.72, u);
       return [
         charStand('khmerMom', mx - 0.34, 0.48, {
           y: 0.14, mode: 'rideMoto', expr: 'momStrict', facing: 1, helmet: true, blob: false,
@@ -472,9 +475,6 @@ export const actorsAt = (f, T) => {
       return [
         charStand('khmerMom', -3.90, 0.46, {
           expr: 'momStrict', facing: 1, pose: 'momFingerWarn', helmet: true,
-        }),
-        charStand('kidYou', -3.06, 0.48, {
-          expr: 'proudSalute', facing: -1, pose: 'saluteOkay',
         }),
       ];
 
